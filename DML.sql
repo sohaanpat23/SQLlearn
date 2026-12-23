@@ -9,6 +9,6 @@ WHERE score is NULL
 DELETE FROM customers
 WHERE id = 7
 
-
+TRUNCATE TABLE people
 
 SELECT * FROM customers
