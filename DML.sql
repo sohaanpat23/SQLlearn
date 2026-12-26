@@ -7,7 +7,7 @@ FROM customers
 
 UPDATE customers
 SET score = 0, country = 'UK'
-WHERE score is NULL
+WHERE score is NULL  /* Where condition is really important for specific updates */
 
 DELETE FROM customers
 WHERE id = 7
